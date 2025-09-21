@@ -1,0 +1,57 @@
+/* index.css */
+body {
+  margin: 0;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: #282d35;
+}
+
+nav {
+  background-color: #21222a;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav img {
+  height: 28.93px;
+  height: 29.93px;
+  top: 31px;
+  left: 26px;
+}
+
+nav span {
+  color: #61dafb;
+  font-weight: 900px;
+  font-size: 28px;
+}
+.content{
+  margin-left: 15px;
+}
+.content h2 {
+  color: white;
+  padding-top: 16px;
+  margin-left: 16px;
+  font-size: 39.06px;
+}
+.content li {
+  color: white;
+  font-size: 16px;
+  font-weight: 400px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 17.81px;
+}
+.blue-list li::marker {
+  color: #61dafb;
+  font-size: 1.5rem;
+}
+.imageContent img {
+  position: absolute;
+  right: 0%;
+  width: 200px;
+height: 270px;
+
+
+opacity: 1;
+
+}
